@@ -1,0 +1,16 @@
+# Qt Creator / qmake generated files
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+Makefile
+Makefile.*
+object_script.*
+
+# Build outputs
+debug/
+release/
+
+# Runtime generated media
+video/
+photo/
+save_video/
